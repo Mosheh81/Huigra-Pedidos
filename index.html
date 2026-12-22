@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huigra Pedidos - Descargar App Oficial</title>
+  <meta name="description" content="Pide tu taxi o mandado en Huigra en segundos. Descarga gratis la aplicación oficial para Android.">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #1e293b;
+      line-height: 1.5;
+      padding: 16px;
+    }
+    .container {
+      max-width: 440px;
+      margin: 12px auto;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #143c78 0%, #1e56a0 100%);
+      color: #ffffff;
+      padding: 28px 20px 24px;
+      text-align: center;
+    }
+    .logo-circle {
+      width: 72px;
+      height: 72px;
+      background: #ffffff;
+      color: #143c78;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin: 0 auto 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin-bottom: 6px;
+    }
+    .header p {
+      font-size: 14px;
+      color: #dbeafe;
+    }
+    .badge {
+      display: inline-block;
+      background: #facc15;
+      color: #1e293b;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-top: 10px;
+    }
+    .content {
+      padding: 22px 20px;
+    }
+    .tarifas-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .tarifas-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #143c78;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+    .tarifa-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px dashed #e2e8f0;
+      font-size: 14px;
+    }
+    .tarifa-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .tarifa-price {
+      font-weight: 700;
+      color: #0f172a;
+      background: #e0f2fe;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .btn-download {
+      display: block;
+      width: 100%;
+      background: #16a34a;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px;
+      border-radius: 14px;
+      box-shadow: 0 6px 15px rgba(22, 163, 74, 0.28);
+      transition: background 0.2s ease;
+    }
+    .btn-download:hover {
+      background: #15803d;
+    }
+    .file-info {
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 8px;
+      margin-bottom: 20px;
+    }
+    .steps-box {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 20px;
+    }
+    .steps-box h2 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #92400e;
+      margin-bottom: 8px;
+    }
+    .steps-box ol {
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+    .steps-box li {
+      margin-bottom: 6px;
+    }
+    .steps-box li:last-child {
+      margin-bottom: 0;
+    }
+    .btn-whatsapp {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px;
+      border-radius: 12px;
+    }
+    .footer {
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      padding: 16px 20px;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+    .driver-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: #475569;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <!-- Si tienes un logo en imagen (ej. logo.png), reemplaza este div por: <img src="logo.png" alt="Huigra Pedidos" style="width:76px;height:76px;border-radius:18px;margin-bottom:12px;"> -->
+      <div class="logo-circle">🚕</div>
+      <h1>Huigra Pedidos</h1>
+      <p>Tu taxi o mandado en Huigra en segundos</p>
+      <span class="badge">100 % Gratis para clientes</span>
+    </div>
+
+    <div class="content">
+      <div class="tarifas-box">
+        <div class="tarifas-title">Tarifas claras en Huigra</div>
+        <div class="tarifa-row">
+          <span>🚕 Carrera corta</span>
+          <span class="tarifa-price">$1.25</span>
+        </div>
+        <div class="tarifa-row">
+          <span>🛍️ Mandado dentro del pueblo</span>
+          <span class="tarifa-price">$1.25</span>
+        </div>
+        <div class="tarifa-row">
+          <span>📦 Mandado fuera del pueblo</span>
+          <span class="tarifa-price">$2.50</span>
+        </div>
+        <div class="tarifa-row">
+          <span>🛣️ Carrera larga</span>
+          <span class="tarifa-price">Según destino</span>
+        </div>
+      </div>
+
+      <!-- IMPORTANTE: Sube tu archivo con el nombre exacto "HuigraPedidos.apk" en la misma carpeta de GitHub -->
+      <a class="btn-download" href="HuigraPedidos.apk" download>
+        ⬇️ Descargar App (Android)
+      </a>
+      <div class="file-info">Versión oficial • Segura y verificada para Huigra</div>
+
+      <div class="steps-box">
+        <h2>¿Cómo instalar en 2 pasos?</h2>
+        <ol>
+          <li>Toca el botón verde <strong>"Descargar App"</strong> y espera a que baje el archivo.</li>
+          <li>Abre el archivo descargado. Si tu celular pide permiso, toca <strong>"Configuración → Permitir"</strong> y luego <strong>"Instalar"</strong>.</li>
+        </ol>
+      </div>
+
+      <!-- IMPORTANTE: Reemplaza 593999999999 por tu número real de WhatsApp con código de Ecuador (593) sin el 0 inicial -->
+      <a class="btn-whatsapp" href="https://wa.me/593999999999?text=Hola,%20necesito%20ayuda%20para%20instalar%20Huigra%20Pedidos" target="_blank" rel="noopener">
+        💬 ¿Necesitas ayuda? Escríbenos por WhatsApp
+      </a>
+    </div>
+
+    <div class="footer">
+      <div>Hecho para la comunidad de Huigra 🇪🇨</div>
+      <!-- Enlace discreto para que tú o los taxistas descarguen la APK de choferes -->
+      <a class="driver-link" href="HuigraPedidosChofer.apk" download>🚕 Descargar App para Choferes</a>
+    </div>
+  </div>
+
+</body>
+</html>
+index.html
+Mostrando index.html.
