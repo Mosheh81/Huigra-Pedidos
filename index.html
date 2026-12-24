@@ -148,21 +148,39 @@
     .steps-box li:last-child {
       margin-bottom: 0;
     }
-    .btn-whatsapp {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      background: #ecfdf5;
-      color: #065f46;
-      border: 1px solid #a7f3d0;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      padding: 12px;
-      border-radius: 12px;
-    }
+   .btn-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #93ddae;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid #16a34a;
+  box-shadow: 0 6px 0 #128c4a, 0 10px 18px rgba(18, 140, 74, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btn-whatsapp:hover {
+  background: #20c55e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 #128c4a, 0 12px 20px rgba(18, 140, 74, 0.3);
+}
+
+.btn-whatsapp:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #128c4a;
+}
+
+.btn-whatsapp:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}
     .footer {
       background: #f8fafc;
       border-top: 1px solid #e2e8f0;
@@ -195,11 +213,11 @@
         <div class="tarifas-title">Tarifas claras en Huigra</div>
         <div class="tarifa-row">
           <span>🚕 Carrera corta</span>
-          <span class="tarifa-price">$1.25</span>
+          <span class="tarifa-price">$1.50</span>
         </div>
         <div class="tarifa-row">
           <span>🛍️ Mandado dentro del pueblo</span>
-          <span class="tarifa-price">$1.25</span>
+          <span class="tarifa-price">$1.50</span>
         </div>
         <div class="tarifa-row">
           <span>📦 Mandado fuera del pueblo</span>
